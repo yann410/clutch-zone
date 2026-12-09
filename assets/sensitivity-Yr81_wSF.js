@@ -1,0 +1,1 @@
+var e=32e3;function t(e){if(!/^\d+$/.test(e.trim()))return;let t=Number(e);return t>=50&&t<=32e3?t:void 0}function n(e,t){return Math.round(e/t*1e3)/1e3}function r(e,t){return Math.round(360/(.07*e*t)*2.54*10)/10}export{t as i,r as n,n as r,e as t};
