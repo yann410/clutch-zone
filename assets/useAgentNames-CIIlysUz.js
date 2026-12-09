@@ -1,0 +1,1 @@
+import{I as e,T as t}from"./index-CIfPaN0p.js";function n(){let{data:n}=e(),r=n.status===`ready`?n.agents:[],i=e=>r.find(n=>t(n.displayName)===e);return{find:i,name:e=>i(e)?.displayName??e.charAt(0).toUpperCase()+e.slice(1)}}export{n as t};
