@@ -1,0 +1,1 @@
+import{B as e,E as t}from"./index-Cx89Umgw.js";function n(){let{data:n}=e(),r=n.status===`ready`?n.agents:[],i=e=>r.find(n=>t(n.displayName)===e);return{find:i,name:e=>i(e)?.displayName??e.charAt(0).toUpperCase()+e.slice(1)}}export{n as t};
