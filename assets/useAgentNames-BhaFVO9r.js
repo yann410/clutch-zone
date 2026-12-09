@@ -1,0 +1,1 @@
+import{E as e,V as t}from"./index-D1z9rF9n.js";function n(){let{data:n}=t(),r=n.status===`ready`?n.agents:[],i=t=>r.find(n=>e(n.displayName)===t);return{find:i,name:e=>i(e)?.displayName??e.charAt(0).toUpperCase()+e.slice(1)}}export{n as t};
